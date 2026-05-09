@@ -1,0 +1,520 @@
+/* Systemized Grid Utilities */
+.dash-right {
+  background-image: repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  pointer-events: none;
+  background-position: 100%;
+  background-repeat: repeat-y;
+  background-size: 1px 7px;
+  background-origin: border-box;
+  border-right: 1px dashed #0000;
+}
+
+.dash-left {
+  background-image: repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  pointer-events: none;
+  background-position: 0;
+  background-repeat: repeat-y;
+  background-size: 1px 7px;
+  background-origin: border-box;
+  border-left: 1px dashed #0000;
+}
+
+.dash-top-solid {
+  border-top: 1px solid #0000;
+  border-color: var(--border);
+}
+
+.dash-top-right-solid {
+  border-top: 1px solid #0000;
+  border-right: 1px solid #0000;
+  border-color: var(--border);
+}
+
+.dash-top-right {
+  background-image:
+    repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px),
+    repeating-linear-gradient(to right, var(--border) 0 5px, transparent 5px 7px);
+  background-position:
+    100% 0,
+    0 0;
+  background-repeat: repeat-y, repeat-x;
+  background-size:
+    1px 7px,
+    7px 1px;
+  background-origin: border-box;
+  background-clip: border-box;
+  border-top: 1px dashed #0000;
+  border-right: 1px dashed #0000;
+}
+
+.dash-top-left {
+  background-image:
+    repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px),
+    repeating-linear-gradient(to right, var(--border) 0 5px, transparent 5px 7px);
+  background-position:
+    0 0,
+    0 0;
+  background-repeat: repeat-y, repeat-x;
+  background-size:
+    1px 7px,
+    7px 1px;
+  background-origin: border-box;
+  background-clip: border-box;
+  border-top: 1px dashed #0000;
+  border-left: 1px dashed #0000;
+}
+
+.dash-top {
+  background-image: repeating-linear-gradient(to right, var(--border) 0 5px, transparent 5px 7px);
+  background-position: 0 0;
+  background-repeat: repeat-x;
+  background-size: 7px 1px;
+  background-origin: border-box;
+  background-clip: border-box;
+  border-top: 1px dashed #0000;
+}
+
+.dash-right-solid {
+  border-right: 1px solid #0000;
+  border-color: var(--border);
+}
+
+.dash-bottom-solid {
+  border-bottom: 1px solid #0000;
+  border-color: var(--border);
+}
+
+.hero-tile-base {
+  background-color: #76dec8;
+}
+
+.rail-divider-lines {
+  background-image:
+    repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px),
+    repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  background-position:
+    0 0,
+    100% 0;
+  background-repeat: repeat-y;
+  background-size: 1px 7px;
+}
+
+.capability-node-grid {
+  position: relative;
+  background-image: repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  background-position: 0 0;
+  background-repeat: repeat-y;
+  background-size: 1px 7px;
+}
+
+.capability-node-grid::before {
+  position: absolute;
+  left: 0;
+  z-index: 3;
+  width: 100%;
+  height: 1px;
+  pointer-events: none;
+  content: "";
+  background-image: repeating-linear-gradient(to right, var(--border) 0 5px, transparent 5px 7px);
+  background-repeat: repeat-x;
+  background-size: 7px 1px;
+}
+
+.capability-node-grid::before {
+  top: 0;
+}
+
+.capability-node-grid::after {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  z-index: 3;
+  width: 1px;
+  pointer-events: none;
+  content: "";
+  background-image: repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  background-repeat: repeat-y;
+  background-size: 1px 7px;
+}
+
+.capability-node {
+  position: relative;
+}
+
+.capability-node:nth-child(-n + 2) {
+  background-image: repeating-linear-gradient(to right, var(--border) 0 5px, transparent 5px 7px);
+  background-position: 0 100%;
+  background-repeat: repeat-x;
+  background-size: 7px 1px;
+}
+
+@media (min-width: 768px) {
+  .capability-node-grid::after {
+    display: none;
+  }
+
+  .capability-node {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      var(--border) 0 5px,
+      transparent 5px 7px
+    );
+    background-position: 100% 0;
+    background-repeat: repeat-y;
+    background-size: 1px 7px;
+  }
+
+  .capability-node:nth-child(-n + 2) {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      var(--border) 0 5px,
+      transparent 5px 7px
+    );
+    background-position: 100% 0;
+    background-repeat: repeat-y;
+    background-size: 1px 7px;
+  }
+}
+
+.capability-band-grid {
+  background-image: none;
+}
+
+.capability-band-cell {
+  background-image:
+    repeating-linear-gradient(to right, var(--border) 0 5px, transparent 5px 7px),
+    repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  background-position:
+    0 100%,
+    100% 0;
+  background-repeat: repeat-x, repeat-y;
+  background-size:
+    7px 1px,
+    1px 7px;
+}
+
+.capability-band-cell:nth-last-child(-n + 2) {
+  background-image: repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  background-position: 100% 0;
+  background-repeat: repeat-y;
+  background-size: 1px 7px;
+}
+
+@media (min-width: 1024px) {
+  .capability-band-cell:nth-last-child(-n + 4) {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      var(--border) 0 5px,
+      transparent 5px 7px
+    );
+    background-position: 100% 0;
+    background-repeat: repeat-y;
+    background-size: 1px 7px;
+  }
+}
+
+.service-grid-cell {
+  background-image:
+    repeating-linear-gradient(to right, var(--border) 0 5px, transparent 5px 7px),
+    repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  background-position:
+    0 100%,
+    100% 0;
+  background-repeat: repeat-x, repeat-y;
+  background-size:
+    7px 1px,
+    1px 7px;
+}
+
+.service-grid-cell:nth-last-child(-n + 2) {
+  background-image: repeating-linear-gradient(to bottom, var(--border) 0 5px, transparent 5px 7px);
+  background-position: 100% 0;
+  background-repeat: repeat-y;
+  background-size: 1px 7px;
+}
+
+@media (min-width: 1024px) {
+  .service-grid-cell:nth-last-child(-n + 3) {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      var(--border) 0 5px,
+      transparent 5px 7px
+    );
+    background-position: 100% 0;
+    background-repeat: repeat-y;
+    background-size: 1px 7px;
+  }
+}
+
+.data-plane-visual,
+.architecture-motion-visual {
+  isolation: isolate;
+}
+
+.system-route-primary {
+  stroke-dasharray: 16 18;
+  animation: system-route-flow 7.2s linear infinite;
+}
+
+.system-route-secondary {
+  animation: system-route-flow 9s linear infinite reverse;
+}
+
+.system-metric-trace {
+  animation: system-metric-breathe 5.6s ease-in-out infinite;
+}
+
+.system-metric-area {
+  animation: system-metric-area-breathe 5.6s ease-in-out infinite;
+}
+
+.system-route-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.system-route-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.scroll-triggered-motion .architecture-flow-path,
+.scroll-triggered-motion .architecture-dashed-path,
+.scroll-triggered-motion .architecture-node,
+.scroll-triggered-motion .architecture-node-bar,
+.scroll-triggered-motion .data-event-dot,
+.scroll-triggered-motion .data-transform-fill,
+.scroll-triggered-motion .data-table-row,
+.scroll-triggered-motion .data-dashboard-bar,
+.scroll-triggered-motion .data-plane-link {
+  animation: none !important;
+}
+
+.architecture-flow-path {
+  stroke-dasharray: 18 18;
+  animation: work-visual-flow 2.4s linear infinite;
+}
+
+.architecture-dashed-path {
+  animation: work-visual-dash 9s linear infinite;
+}
+
+.architecture-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: work-node-pulse 3.6s ease-in-out infinite;
+}
+
+.architecture-node-bar {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: work-node-bar 2.8s ease-in-out infinite;
+}
+
+.architecture-node:nth-of-type(2n) .architecture-node-bar {
+  animation-delay: 0.8s;
+}
+
+.data-event-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: data-event-blink 2.6s ease-in-out infinite;
+}
+
+.data-transform-fill {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: data-transform-fill 3.4s ease-in-out infinite;
+}
+
+.data-table-row {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: data-table-write 2.9s ease-in-out infinite;
+}
+
+.data-dashboard-bar {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: data-bar-rise 2.6s ease-in-out infinite;
+}
+
+.data-plane-link {
+  stroke-dashoffset: 0;
+  animation: data-link-flow 2.8s linear infinite;
+}
+
+@keyframes system-route-flow {
+  to {
+    stroke-dashoffset: -68;
+  }
+}
+
+@keyframes system-metric-breathe {
+  0%,
+  100% {
+    opacity: 0.58;
+  }
+
+  50% {
+    opacity: 0.88;
+  }
+}
+
+@keyframes system-metric-area-breathe {
+  0%,
+  100% {
+    opacity: 0.64;
+  }
+
+  50% {
+    opacity: 0.92;
+  }
+}
+
+@keyframes system-route-dot-pulse {
+  0%,
+  100% {
+    opacity: 0.7;
+    transform: scale(0.92);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes system-route-ring-pulse {
+  0%,
+  100% {
+    opacity: 0.28;
+    transform: scale(0.82);
+  }
+
+  50% {
+    opacity: 0.78;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes work-visual-flow {
+  to {
+    stroke-dashoffset: -72;
+  }
+}
+
+@keyframes work-visual-dash {
+  to {
+    stroke-dashoffset: -144;
+  }
+}
+
+@keyframes data-event-blink {
+  0%,
+  100% {
+    opacity: 0.34;
+    transform: scale(0.76);
+  }
+
+  42% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes data-transform-fill {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scaleX(0.24);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes data-table-write {
+  0%,
+  100% {
+    opacity: 0.48;
+    transform: scaleX(0.52);
+  }
+
+  48% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes data-bar-rise {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scaleY(0.42);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes data-link-flow {
+  to {
+    stroke-dashoffset: -72;
+  }
+}
+
+@keyframes work-node-pulse {
+  0%,
+  100% {
+    opacity: 0.82;
+    transform: scale(1);
+  }
+
+  45% {
+    opacity: 1;
+    transform: scale(1.018);
+  }
+}
+
+@keyframes work-node-bar {
+  0%,
+  100% {
+    opacity: 0.68;
+    transform: scaleX(0.72);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .type-flicker-char {
+    opacity: 1;
+  }
+
+  .typewriter-caret {
+    display: none;
+  }
+}

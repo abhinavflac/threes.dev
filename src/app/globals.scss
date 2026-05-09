@@ -1,0 +1,11 @@
+@use "../styles/tokens";
+@use "../styles/base";
+@use "../styles/layout";
+@use "../styles/contact";
+@use "../styles/footer";
+@use "../styles/motion";
+@use "../styles/sections";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

@@ -1,0 +1,13 @@
+<svg width="150" height="150" viewBox="45 15 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#F5F5F5" stroke-width="5" stroke-linejoin="round">
+    <polygon points="120,20 155,40 120,60 85,40"/>
+    <polygon points="85,40 120,60 120,100 85,80"/>
+    <polygon points="155,40 120,60 120,100 155,80"/>
+    <polygon points="85,80 120,100 85,120 50,100"/>
+    <polygon points="50,100 85,120 85,160 50,140"/>
+    <polygon points="120,100 85,120 85,160 120,140"/>
+    <polygon points="155,80 190,100 155,120 120,100"/>
+    <polygon points="120,100 155,120 155,160 120,140"/>
+    <polygon points="190,100 155,120 155,160 190,140"/>
+  </g>
+</svg>
